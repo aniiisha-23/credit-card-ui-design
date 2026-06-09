@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROPHECY by ANISHA — Premium Credit Card Studio</title>
+  <!-- Google Fonts: Loading multiple styles for active typography switching -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Abstract Doodles & Neon Glow Spots Background -->
+  <div class="bg-glow bg-glow-pink"></div>
+  <div class="bg-glow bg-glow-blue"></div>
+  <div class="bg-glow bg-glow-purple"></div>
+  
+  <div class="abstract-grid"></div>
+  <div class="abstract-doodles" id="doodles-container"></div>
+
+  <!-- Main App Container -->
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+            <polyline points="2 17 12 22 22 17"/>
+            <polyline points="2 12 12 17 22 12"/>
+          </svg>
+        </div>
+        <div class="brand-text-block">
+          <span class="brand-name">PROPHECY</span>
+          <span class="brand-subname">by ANISHA</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="#" class="menu-item active">
+          <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 2 12 22Z"/>
+            <path d="M12 2V12L19 15"/>
+          </svg>
+          <span>Studio Canvas</span>
+        </a>
+        <a href="#" class="menu-item">
+          <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="4" ry="4"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+          <span>Preset Library</span>
+        </a>
+        <a href="#" class="menu-item">
+          <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+          <span>Materials</span>
+        </a>
+        <a href="#" class="menu-item">
+          <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+            <polyline points="16 6 12 2 8 6"/>
+            <line x1="12" y1="2" x2="12" y2="15"/>
+          </svg>
+          <span>Export Gallery</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-user">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=256&h=256" alt="Anisha" class="user-avatar" id="user-avatar-img">
+        <div class="user-info">
+          <span class="user-name">Anisha Semwal</span>
+          <span class="user-plan">Lead Architect</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Studio Workspace -->
+    <main class="main-content">
+      
+      <!-- Header Area -->
+      <header class="content-header">
+        <div class="header-greeting">
+          <h1>PROPHECY Card Studio</h1>
+          <p>Design, customize, and render high-fidelity custom digital cards.</p>
+        </div>
+        <div class="header-actions">
+          <div class="badge-premium">
+            <span class="pulse-ring"></span>
+            <span class="badge-text">PROPHECY ENGINE V2</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Grid -->
+      <div class="dashboard-grid">
+        
+        <!-- Left Column: The 3D Interactive Card Showcase -->
+        <section class="card-showcase-section">
+          <div class="card-display-container">
+            <!-- 3D Parallax Wrap -->
+            <div class="card-3d-wrapper" id="card-3d">
+              <div class="card-inner" id="card-inner-element">
+                
+                <!-- FRONT OF CARD -->
+                <div class="card-face card-front theme-pink-neon">
+                  <div class="card-shine" style="opacity: 0.8;"></div>
+                  <div class="card-texture-overlay" id="card-texture-front"></div>
+                  <div class="card-pattern"></div>
+                  
+                  <div class="card-header-row">
+                    <div class="card-brand-logo">
+                      <span class="logo-text">PROPHECY</span>
+                      <span class="logo-subtext">by ANISHA</span>
+                    </div>
+                    <div class="contactless-signal" id="card-nfc-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 8a10 10 0 0 1 14 0" />
+                        <path d="M8 11a6 6 0 0 1 8 0" />
+                        <path d="M11 14a2 2 0 0 1 2 0" />
+                      </svg>
+                    </div>
+                  </div>
+
+                  <div class="card-chip-row">
+                    <div class="emv-chip chip-gold" id="card-chip-element">
+                      <div class="chip-line"></div>
+                      <div class="chip-line"></div>
+                      <div class="chip-line"></div>
+                      <div class="chip-line"></div>
+                      <div class="chip-inner"></div>
+                    </div>
+                  </div>
+
+                  <div class="card-number-display font-space-grotesk" id="card-num-front">•••• •••• •••• 8848</div>
+
+                  <div class="card-footer-row">
+                    <div class="cardholder-details">
+                      <span class="label">CARDHOLDER</span>
+                      <span class="value font-space-grotesk" id="card-holder-front">ANISHA SEMWAL</span>
+                    </div>
+                    <div class="expiry-details">
+                      <span class="label">EXPIRES</span>
+                      <span class="value font-space-grotesk" id="card-expiry-front">08/29</span>
+                    </div>
+                    <div class="payment-network" id="card-network-element">
+                      <svg class="network-logo logo-mastercard" viewBox="0 0 24 24" fill="none" stroke-width="0">
+                        <circle cx="9" cy="12" r="7" fill="rgba(255,255,255,0.8)" style="mix-blend-mode: overlay;" />
+                        <circle cx="15" cy="12" r="7" fill="rgba(255,255,255,0.6)" style="mix-blend-mode: overlay;" />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- BACK OF CARD -->
+                <div class="card-face card-back theme-pink-neon">
+                  <div class="magnetic-strip"></div>
+                  <div class="card-texture-overlay" id="card-texture-back"></div>
+                  <div class="back-details-row">
+                    <div class="signature-area">
+                      <span class="signature-text" id="signature-mock">Anisha Semwal</span>
+                    </div>
+                    <div class="cvv-display">
+                      <span class="label">CVV</span>
+                      <span class="cvv-value font-space-grotesk" id="card-cvv-back">•••</span>
+                    </div>
+                  </div>
+                  <div class="back-footer-row">
+                    <p class="back-legal">Authorized signature. Crafted using Prophecy Card Studio. Powered by customized HSL shading layers. Non-transferable.</p>
+                    <div class="hologram"></div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Instant Controls -->
+          <div class="card-quick-actions">
+            <button class="action-btn" id="btn-flip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+              </svg>
+              <span>Flip Card</span>
+            </button>
+            <button class="action-btn" id="btn-reveal">
+              <svg id="reveal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <span id="reveal-text">Reveal Card</span>
+            </button>
+            <button class="action-btn" id="btn-reset">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                <polyline points="3 3 3 8 8 8"/>
+              </svg>
+              <span>Reset Canvas</span>
+            </button>
+            <button class="action-btn danger" id="btn-freeze">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+              <span id="freeze-text">Lock Layer</span>
+            </button>
+          </div>
+
+          <!-- Dynamic Specification Sheet -->
+          <div class="metrics-card glassmorphism-card spec-sheet-card">
+            <div class="metric-header">
+              <div class="metric-title">
+                <h3>Active Design Specifications</h3>
+                <p>Realtime output file configurations</p>
+              </div>
+              <span class="spec-build-badge">Ready to Export</span>
+            </div>
+            
+            <div class="spec-grid">
+              <div class="spec-item">
+                <span class="spec-label">Hologram Theme</span>
+                <span class="spec-value" id="spec-theme">Pink Neon</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Material Texture</span>
+                <span class="spec-value" id="spec-texture">Matte Glass</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">Font Family</span>
+                <span class="spec-value" id="spec-font">Space Grotesk</span>
+              </div>
+              <div class="spec-item">
+                <span class="spec-label">EMV Chip Grade</span>
+                <span class="spec-value" id="spec-chip">Classic Gold</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Column: Card Configuration & Fintech Panel -->
+        <section class="card-settings-section">
+          
+          <!-- Tabbed Selection (Customizer vs Settings) -->
+          <div class="panel-tabs">
+            <button class="tab-btn active" data-tab="tab-customizer">Colors & Finishes</button>
+            <button class="tab-btn" data-tab="tab-limits">Typography & Hardware</button>
+            <button class="tab-btn" data-tab="tab-details">Card Details</button>
+          </div>
+
+          <!-- TAB 1: COLORS & FINISHES -->
+          <div class="tab-content active" id="tab-customizer">
+            <div class="settings-group">
+              <h3>Holographic Gradients</h3>
+              <p class="group-subtitle">Select a vibrant color profile for the digital card body.</p>
+              
+              <div class="theme-grid">
+                <div class="theme-option active" data-theme="theme-pink-neon">
+                  <div class="theme-preview pink-neon-preview"></div>
+                  <span>Pink Neon</span>
+                </div>
+                <div class="theme-option" data-theme="theme-obsidian-gold">
+                  <div class="theme-preview obsidian-gold-preview"></div>
+                  <span>Obsidian Gold</span>
+                </div>
+                <div class="theme-option" data-theme="theme-cobalt-cyan">
+                  <div class="theme-preview cobalt-cyan-preview"></div>
+                  <span>Cobalt Cyan</span>
+                </div>
+                <div class="theme-option" data-theme="theme-emerald-violet">
+                  <div class="theme-preview emerald-violet-preview"></div>
+                  <span>Deep Aurora</span>
+                </div>
+                <div class="theme-option" data-theme="theme-sunset-coral">
+                  <div class="theme-preview sunset-coral-preview"></div>
+                  <span>Sunset Coral</span>
+                </div>
+                <div class="theme-option" data-theme="theme-cyberpunk-green">
+                  <div class="theme-preview cyberpunk-green-preview"></div>
+                  <span>Cyber Green</span>
+                </div>
+                <div class="theme-option" data-theme="theme-glacier-ice">
+                  <div class="theme-preview glacier-ice-preview"></div>
+                  <span>Glacier Ice</span>
+                </div>
+                <div class="theme-option" data-theme="theme-carbon-stealth">
+                  <div class="theme-preview carbon-stealth-preview"></div>
+                  <span>Carbon Stealth</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <h3>Material Texture Overlays</h3>
+              <p class="group-subtitle">Apply realistic finishes onto the card surface.</p>
+              
+              <div class="texture-selector-grid">
+                <button class="texture-btn active" data-texture="texture-matte">Matte Glass</button>
+                <button class="texture-btn" data-texture="texture-brushed">Brushed Steel</button>
+                <button class="texture-btn" data-texture="texture-carbon">Carbon Fiber</button>
+                <button class="texture-btn" data-texture="texture-hologram">Laser Hologram</button>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <h3>Reflection & Shine</h3>
+              <p class="group-subtitle">Adjust the glossy light reflection overlay intensity.</p>
+              
+              <div class="limit-slider-group">
+                <div class="slider-header">
+                  <span>Gloss Highlight Opacity</span>
+                  <span class="slider-value" id="val-shine-slider">80%</span>
+                </div>
+                <input type="range" id="slider-shine" min="10" max="100" step="5" value="80" class="custom-range-slider">
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 2: TYPOGRAPHY & HARDWARE -->
+          <div class="tab-content" id="tab-limits">
+            <div class="settings-group">
+              <h3>Typography Font Family</h3>
+              <p class="group-subtitle">Select the font for card numbers, holder name, and expiry.</p>
+              
+              <div class="font-selector-grid">
+                <div class="font-option active" data-font="font-space-grotesk">
+                  <span class="font-preview" style="font-family: 'Space Grotesk', sans-serif;">Space Grotesk</span>
+                  <span class="font-label">Geometric Tech</span>
+                </div>
+                <div class="font-option" data-font="font-garamond">
+                  <span class="font-preview" style="font-family: 'Cormorant Garamond', serif; font-size: 18px;">Cormorant Garamond</span>
+                  <span class="font-label">Luxury Serif</span>
+                </div>
+                <div class="font-option" data-font="font-montserrat">
+                  <span class="font-preview" style="font-family: 'Montserrat', sans-serif;">Montserrat</span>
+                  <span class="font-label">Classic Modern</span>
+                </div>
+                <div class="font-option" data-font="font-mono">
+                  <span class="font-preview" style="font-family: 'Share Tech Mono', monospace;">Share Tech Mono</span>
+                  <span class="font-label">Futuristic Digital</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <h3>Hardware Customizations</h3>
+              <p class="group-subtitle">Select card detail structures and visual finishes.</p>
+              
+              <div class="hardware-row">
+                <div class="hw-select-box">
+                  <label for="select-chip">EMV Chip Style</label>
+                  <select id="select-chip">
+                    <option value="chip-gold">Gold Classic</option>
+                    <option value="chip-platinum">Platinum Chrome</option>
+                    <option value="chip-dark">Dark Carbon</option>
+                  </select>
+                </div>
+                
+                <div class="hw-select-box">
+                  <label for="select-logo">Payment Network</label>
+                  <select id="select-logo">
+                    <option value="logo-mastercard">Mastercard (Luxury circles)</option>
+                    <option value="logo-visa">Visa (Clean minimalist)</option>
+                    <option value="logo-amex">Amex (Chevron)</option>
+                    <option value="logo-none">None (Plain Minimalist)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="settings-group">
+              <h3>Visual Rendering Toggles</h3>
+              <p class="group-subtitle">Enable realistic text effects and digital signals.</p>
+              
+              <div class="security-toggles">
+                <div class="toggle-card">
+                  <div class="toggle-info">
+                    <h4>3D Raised Embossing</h4>
+                    <p>Adds a dynamic shadow to numbers mimicking raised metal.</p>
+                  </div>
+                  <label class="switch-container">
+                    <input type="checkbox" id="toggle-emboss">
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+
+                <div class="toggle-card">
+                  <div class="toggle-info">
+                    <h4>Contactless Signal (NFC)</h4>
+                    <p>Toggle contactless tap signal icon visibility.</p>
+                  </div>
+                  <label class="switch-container">
+                    <input type="checkbox" id="toggle-nfc-visibility" checked>
+                    <span class="switch-slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 3: CARD DETAILS -->
+          <div class="tab-content" id="tab-details">
+            <div class="settings-group">
+              <h3>Card Text Contents</h3>
+              <p class="group-subtitle">Configure the numbers and text visible on the mockup faces.</p>
+              
+              <div class="input-form">
+                <div class="form-field">
+                  <label for="input-holder">Cardholder Name</label>
+                  <input type="text" id="input-holder" value="Anisha Semwal" maxlength="24" autocomplete="off" placeholder="e.g. ANISHA SEMWAL">
+                </div>
+                
+                <div class="form-field">
+                  <label for="input-number">Card Number</label>
+                  <input type="text" id="input-number" value="4820 5940 8827 8848" maxlength="19" autocomplete="off" placeholder="XXXX XXXX XXXX XXXX">
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field half">
+                    <label for="input-expiry">Expiry Date</label>
+                    <input type="text" id="input-expiry" value="08/29" maxlength="5" autocomplete="off" placeholder="MM/YY">
+                  </div>
+                  <div class="form-field half">
+                    <label for="input-cvv">CVV</label>
+                    <input type="password" id="input-cvv" value="384" maxlength="3" autocomplete="off" placeholder="•••">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Custom Accent Color Picker -->
+            <div class="spending-analytics glassmorphism-card color-customizer-card">
+              <h3>Advanced Light Customizer</h3>
+              <p class="group-subtitle">Refine the ambient background neon glow balance.</p>
+              
+              <div class="glow-adjusters-row">
+                <div class="glow-slider-wrapper">
+                  <span>Pink Glow</span>
+                  <input type="range" id="glow-pink" min="0" max="100" value="80" class="custom-range-slider-short">
+                </div>
+                <div class="glow-slider-wrapper">
+                  <span>Blue Glow</span>
+                  <input type="range" id="glow-blue" min="0" max="100" value="70" class="custom-range-slider-short">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+      </div>
+
+      <!-- Bottom Dashboard Grid: Templates & Studio Output -->
+      <div class="bottom-grid">
+        
+        <!-- Prebuilt Templates Gallery -->
+        <section class="transactions-section glassmorphism-card templates-gallery-section">
+          <div class="section-header">
+            <h3>Prebuilt Studio Presets</h3>
+            <span class="gallery-info">Click to load templates instantly</span>
+          </div>
+
+          <div class="preset-templates-list">
+            
+            <div class="preset-card-item active" data-preset="stealth-obsidian">
+              <div class="preset-card-dot" style="background: linear-gradient(135deg, #1f1f2e 0%, #cf9f3b 100%);"></div>
+              <div class="preset-info">
+                <div class="preset-name">Stealth Obsidian Gold</div>
+                <div class="preset-meta">Obsidian Gradient &bull; Cormorant Garamond Font</div>
+              </div>
+            </div>
+
+            <div class="preset-card-item" data-preset="neon-dream">
+              <div class="preset-card-dot" style="background: linear-gradient(135deg, #ff007f 0%, #00e5ff 100%);"></div>
+              <div class="preset-info">
+                <div class="preset-name">Pink Neon Dream</div>
+                <div class="preset-meta">Pink-to-Blue Neon Gradient &bull; Space Grotesk Font</div>
+              </div>
+            </div>
+
+            <div class="preset-card-item" data-preset="glacier-cyber">
+              <div class="preset-card-dot" style="background: linear-gradient(135deg, #1fa2ff 0%, #a6ffcb 100%);"></div>
+              <div class="preset-info">
+                <div class="preset-name">Glacier Cyber Spark</div>
+                <div class="preset-meta">Glacier Gradient &bull; Share Tech Mono Font &bull; Brushed Steel</div>
+              </div>
+            </div>
+
+            <div class="preset-card-item" data-preset="carbon-minimal">
+              <div class="preset-card-dot" style="background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);"></div>
+              <div class="preset-info">
+                <div class="preset-name">Carbon Stealth Minimalist</div>
+                <div class="preset-meta">Dark Slate Gradient &bull; Montserrat Font &bull; Carbon Finish</div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Studio Control & Export Center -->
+        <section class="quick-send-section glassmorphism-card export-center-section">
+          <h3>Compile & Export Design</h3>
+          <p class="section-subtitle">Simulate high-resolution compiling for Figma or print assets.</p>
+          
+          <div class="export-config-group">
+            <div class="export-quality-picker">
+              <span class="export-label">Export Quality Grade</span>
+              <div class="quality-pills">
+                <button class="quality-pill active" data-quality="figma">Figma Ready</button>
+                <button class="quality-pill" data-quality="4k">4K UHD</button>
+                <button class="quality-pill" data-quality="print">3D Vector PDF</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="transfer-inputs export-inputs">
+            <button class="send-transfer-btn compile-btn" id="btn-compile-design">
+              <span>Export Design Layout</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Custom Toast Notification -->
+  <div class="toast-notification" id="toast">
+    <div class="toast-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+        <polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+    </div>
+    <span class="toast-message" id="toast-msg">Card design saved!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
